@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-5-react-quiz/static/css/main.beb13c0a.css",
+    "main.js": "/react-5-react-quiz/static/js/main.49ca16b8.js",
+    "index.html": "/react-5-react-quiz/index.html",
+    "main.beb13c0a.css.map": "/react-5-react-quiz/static/css/main.beb13c0a.css.map",
+    "main.49ca16b8.js.map": "/react-5-react-quiz/static/js/main.49ca16b8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.beb13c0a.css",
+    "static/js/main.49ca16b8.js"
+  ]
+}
